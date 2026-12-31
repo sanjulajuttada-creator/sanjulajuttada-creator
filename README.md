@@ -6,7 +6,7 @@ I'm a data science student at UT Dallas (B.S., expected May 2029). I'm intereste
 
 ### Experience
 - **Undergraduate Research Assistant**, SPUR, UT Dallas: transit accessibility analysis across the Dallas-Fort Worth region
-- **Web Developer (Backend)**, Indigo Magazine at UT Dallas
+- **Frontend Web Developer**, Indigo Magazine at UT Dallas
 
 ## Projects
 
